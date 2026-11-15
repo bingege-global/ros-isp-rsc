@@ -211,7 +211,8 @@ add address=58.83.178.0/23 list=CU
 add address=58.83.180.0/22 list=CU
 add address=58.83.184.0/21 list=CU
 add address=58.100.0.0/16 list=CU
-add address=58.101.0.0/17 list=CU
+add address=58.101.32.0/19 list=CU
+add address=58.101.64.0/18 list=CU
 add address=58.101.128.0/18 list=CU
 add address=58.101.192.0/19 list=CU
 add address=58.101.224.0/20 list=CU
@@ -236,7 +237,11 @@ add address=59.83.224.0/21 list=CU
 add address=59.83.232.0/22 list=CU
 add address=59.107.24.0/24 list=CU
 add address=59.151.18.0/23 list=CU
-add address=59.151.32.0/19 list=CU
+add address=59.151.32.0/20 list=CU
+add address=59.151.48.0/23 list=CU
+add address=59.151.50.0/24 list=CU
+add address=59.151.52.0/22 list=CU
+add address=59.151.56.0/21 list=CU
 add address=59.153.168.0/24 list=CU
 add address=59.153.172.0/24 list=CU
 add address=59.252.0.0/16 list=CU
@@ -392,7 +397,6 @@ add address=103.41.3.0/24 list=CU
 add address=103.43.184.0/22 list=CU
 add address=103.43.240.0/23 list=CU
 add address=103.45.72.0/21 list=CU
-add address=103.45.160.0/24 list=CU
 add address=103.45.169.0/24 list=CU
 add address=103.45.171.0/24 list=CU
 add address=103.46.169.0/24 list=CU
@@ -445,7 +449,6 @@ add address=103.108.244.0/24 list=CU
 add address=103.108.247.0/24 list=CU
 add address=103.110.132.0/22 list=CU
 add address=103.111.64.0/24 list=CU
-add address=103.113.6.0/23 list=CU
 add address=103.116.138.0/24 list=CU
 add address=103.117.220.0/22 list=CU
 add address=103.118.52.0/22 list=CU
@@ -461,7 +464,6 @@ add address=103.135.160.0/22 list=CU
 add address=103.135.164.0/23 list=CU
 add address=103.140.14.0/23 list=CU
 add address=103.141.10.0/23 list=CU
-add address=103.142.82.0/24 list=CU
 add address=103.142.234.0/23 list=CU
 add address=103.144.159.0/24 list=CU
 add address=103.146.126.0/23 list=CU
@@ -543,7 +545,6 @@ add address=103.238.184.0/24 list=CU
 add address=103.238.188.0/22 list=CU
 add address=103.239.68.0/22 list=CU
 add address=103.239.192.0/22 list=CU
-add address=103.239.246.0/24 list=CU
 add address=103.240.36.0/22 list=CU
 add address=103.240.84.0/22 list=CU
 add address=103.240.124.0/22 list=CU
@@ -575,7 +576,6 @@ add address=103.253.60.0/22 list=CU
 add address=103.254.77.0/24 list=CU
 add address=103.254.78.0/24 list=CU
 add address=103.255.92.0/22 list=CU
-add address=106.2.89.0/24 list=CU
 add address=106.3.84.0/22 list=CU
 add address=106.3.128.0/20 list=CU
 add address=106.3.144.0/22 list=CU
@@ -605,7 +605,23 @@ add address=110.43.200.0/21 list=CU
 add address=110.43.208.0/21 list=CU
 add address=110.43.240.0/20 list=CU
 add address=110.51.0.0/16 list=CU
-add address=110.52.0.0/15 list=CU
+add address=110.52.0.0/17 list=CU
+add address=110.52.128.0/18 list=CU
+add address=110.52.192.0/21 list=CU
+add address=110.52.200.0/23 list=CU
+add address=110.52.202.0/25 list=CU
+add address=110.52.202.128/26 list=CU
+add address=110.52.202.192/27 list=CU
+add address=110.52.202.224/29 list=CU
+add address=110.52.202.233/32 list=CU
+add address=110.52.202.234/31 list=CU
+add address=110.52.202.236/30 list=CU
+add address=110.52.202.240/28 list=CU
+add address=110.52.203.0/24 list=CU
+add address=110.52.204.0/22 list=CU
+add address=110.52.208.0/20 list=CU
+add address=110.52.224.0/19 list=CU
+add address=110.53.0.0/16 list=CU
 add address=110.72.0.0/15 list=CU
 add address=110.76.192.0/18 list=CU
 add address=110.77.0.0/17 list=CU
@@ -830,7 +846,7 @@ add address=118.194.48.0/21 list=CU
 add address=118.194.240.0/24 list=CU
 add address=118.194.242.0/23 list=CU
 add address=118.194.244.0/24 list=CU
-add address=118.194.246.0/23 list=CU
+add address=118.194.246.0/24 list=CU
 add address=118.212.0.0/16 list=CU
 add address=118.244.128.0/18 list=CU
 add address=118.244.240.0/20 list=CU
@@ -846,7 +862,6 @@ add address=119.48.0.0/13 list=CU
 add address=119.62.0.0/16 list=CU
 add address=119.80.0.0/21 list=CU
 add address=119.80.8.0/22 list=CU
-add address=119.80.56.0/24 list=CU
 add address=119.80.160.0/23 list=CU
 add address=119.80.162.0/24 list=CU
 add address=119.88.128.0/17 list=CU
@@ -1198,8 +1213,8 @@ add address=163.142.0.0/16 list=CU
 add address=163.177.0.0/16 list=CU
 add address=163.179.0.0/16 list=CU
 add address=163.204.0.0/16 list=CU
-add address=163.223.72.0/23 list=CU
 add address=165.101.70.0/24 list=CU
+add address=169.40.208.0/22 list=CU
 add address=171.34.0.0/15 list=CU
 add address=171.36.0.0/14 list=CU
 add address=171.116.0.0/14 list=CU
@@ -1561,6 +1576,7 @@ add address=211.162.119.0/24 list=CU
 add address=211.162.120.0/21 list=CU
 add address=211.162.200.0/22 list=CU
 add address=211.167.64.0/19 list=CU
+add address=211.167.117.0/24 list=CU
 add address=211.167.176.0/20 list=CU
 add address=211.167.224.0/19 list=CU
 add address=218.7.0.0/16 list=CU
@@ -1761,7 +1777,8 @@ add address=222.126.135.0/24 list=CU
 add address=222.126.136.0/23 list=CU
 add address=222.126.145.0/24 list=CU
 add address=222.126.174.0/23 list=CU
-add address=222.126.188.0/22 list=CU
+add address=222.126.189.0/24 list=CU
+add address=222.126.190.0/23 list=CU
 add address=222.126.198.0/23 list=CU
 add address=222.126.204.0/22 list=CU
 add address=222.126.210.0/23 list=CU
